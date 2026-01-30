@@ -12,6 +12,17 @@ The project also includes an automation suite under `automation/` that uses Sele
 - `assets/style.css`: layout and visual styling.
 - `automation/`: Selenium-based UI tests with Maven configuration and reporting artifacts.
 
+## Screenshots
+| Landing Page | Question: 1 + 2 | Question: 5 + 5 |
+| --- | --- | --- |
+| ![Landing Page](automation/artifacts/01-landing-page.png) | ![Question: 1 + 2](automation/artifacts/question-what-is-1-2.png) | ![Question: 5 + 5](automation/artifacts/question-what-is-5-5.png) |
+| Question: 6 × 2 | Question: 7 − 4 | Question: 9 − 3 |
+| --- | --- | --- |
+| ![Question: 6 × 2](automation/artifacts/question-what-is-6-x-2.png) | ![Question: 7 − 4](automation/artifacts/question-what-is-7-4.png) | ![Question: 9 − 3](automation/artifacts/question-what-is-9-3.png) |
+| Final Results | Final Results (Scrolled) |  |
+| --- | --- | --- |
+| ![Final Results](automation/artifacts/final-results.png) | ![Final Results (Scrolled)](automation/artifacts/final-results-scrolled.png) |  |
+
 ## Run the Quiz
 1. Start a local PHP server in this folder.
 2. Open the app at http://localhost:8000/index.php.
