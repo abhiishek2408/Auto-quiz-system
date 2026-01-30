@@ -27,6 +27,11 @@ The project also includes an automation suite under `automation/` that uses Sele
 1. Start a local PHP server in this folder.
 2. Open the app at http://localhost:8000/index.php.
 
+**Command (Windows PowerShell or CMD)**
+```bash
+php -S localhost:8000
+```
+
 ## Automation (Selenium WebDriver)
 The automation project is in the `automation` folder.
 
@@ -34,6 +39,10 @@ The automation project is in the `automation` folder.
 - Make sure Chrome and ChromeDriver are installed.
 - From `automation`, run Maven tests and pass the base URL if needed:
   - Default URL: http://localhost:8000/index.php
+  - Command:
+    ```bash
+    mvn test -DbaseUrl=http://localhost:8000/index.php
+    ```
 
 ### Artifacts
 Screenshots are saved to `automation/artifacts`.
@@ -47,6 +56,16 @@ Screenshots are saved to `automation/artifacts`.
 If you have ffmpeg installed, you can record the full test run:
 - Timed recording (default 10 minutes): run [automation/recording/start-recording.ps1](automation/recording/start-recording.ps1)
 - Manual stop (press Q to stop): run [automation/recording/start-recording-manual.ps1](automation/recording/start-recording-manual.ps1)
+
+**Commands**
+```bash
+powershell -ExecutionPolicy Bypass -File automation/recording/start-recording.ps1
+```
+```bash
+powershell -ExecutionPolicy Bypass -File automation/recording/start-recording-manual.ps1
+```
+
+To stop the manual recording, focus the recording terminal and press **Q**.
 
 The output file is saved to [automation/artifacts/test-run.mp4](automation/artifacts/test-run.mp4).
 
